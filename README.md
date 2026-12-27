@@ -3,14 +3,14 @@
   <!-- <br/><b>MySQL</b> -->
 <!-- </p> --> -->
 <p align="center">
-  <img src="youtube-icon.png" width="120" alt="YouTube icon"/>
+  <img src="youtube-icon.png" width="170" height="90" alt="YouTube icon"/>
 </p>
 
 
 <h1 align="center">YouTube Trending Videos & Audience Engagement Analysis</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=950101&center=true&vCenter=true&width=600&lines=10%2C000+Records;17+Categories+%7C+23+Countries;10+Analytical+Questions" alt="10,000 records, 17 categories, 23 countries, 10 analytical questions"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FF0000&center=true&vCenter=true&width=600&lines=10%2C000+Records;17+Categories+%7C+23+Countries;10+Analytical+Questions" alt="10,000 records, 17 categories, 23 countries, 10 analytical questions"/>
 </p>
 
 SQL analysis of a YouTube trending videos dataset using MySQL.
